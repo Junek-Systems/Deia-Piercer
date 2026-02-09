@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Deia Piercer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@300,400,500,700,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="css/desktop.css">
+</head>
+<body>
+
+<header>
+  <div class="header-container">
+
+    <div class="header-logo">
+      <img src="img/logo.png" alt="Logo" class="logo">
+    </div>
+
+    <nav class="header-nav">
+      <a href="#perfurações">Perfurações</a>
+      <a href="#loja">Loja</a>
+      <a href="#orçamento">Orçamento</a>
+    </nav>
+
+  </div>
+</header>
+
+<!-- ESTILO DE ESCRITAS -->
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+</style>
+
+<!-- SOBRE -->
+<section id="home" class="home">
+    <div class="home-container">
+        <div class="home-img">
+            <img src="img/deia.png" alt="Deia Piercer">
+        </div>
+
+        <div class="home-texto">
+            <h2 class="titulo-marca">Joias que transformam atitude em identidade!</h2>
+            <p>
+            Oi, sou a Deia! Sou <strong>body piercer</strong> e atuo em <strong>Curitiba/PR</strong>, unindo técnica, cuidado e respeito em cada trabalho realizado. Atendo diferentes estilos e tipos de <strong>piercing</strong>, sempre utilizando materiais esterilizados, joias de qualidade e atenção total aos detalhes, valorizando a identidade de cada cliente. Também realizo a <strong>perfuração de bebê</strong>, com segurança, carinho e todo o cuidado que esse momento especial exige.</p>
+    </div>
+</section>
+
+    <!-- TELA DE IMPACTO -->
+<section class="intro-impacto">
+  <div class="intro-textos">
+    <h1 class="frase">SEU CORPO.</h1>
+    <h1 class="frase">SUA IDENTIDADE.</h1>
+    <h1 class="frase destaque">MEU CUIDADO.</h1>
+  </div>
+</section>
+
+<!-- HERO / CARROSSEL -->
+<section id="perfurações" class="hero">
+  <div class="carousel-container">
+    <div class="carousel" id="carousel">
+      <img src="img/furo1.png" alt="Imagem 1">
+      <img src="img/furo2.png" alt="Imagem 2">
+      <img src="img/furo3.png" alt="Imagem 3">
+      <img src="img/furo4.png" alt="Imagem 4">
+      <img src="img/furo5.png" alt="Imagem 5">
+    </div>
+    <br>
+    <p class="instagram-texto">
+  Acompanhe de perto meus trabalhos no instagram!
+    </p>
+    <a 
+        href="https://www.instagram.com/deia.piercer?igsh=MW9zODk3ZzJ4YWpsMA%3D%3D&utm_source=qr" 
+         target="_blank" 
+        class="btn-instagram">
+  <span class="insta-icon"><img width="35" height="35" src="https://img.icons8.com/windows/32/FFFFFF/instagram-new.png" alt="instagram-new"/></span>
+  <span class="insta-text">@Deia.Piercer</span>
+</a>
+  </div>
+</section>
+
+<!-- JOIAS -->
+<section id="loja">
+    <h2>Joias à venda</h2>
+    <p class="joias-texto">
+        Joias esterilizadas, seguras e pensadas para valorizar cada furação.
+    </p>
+
+    <div class="joias-grid">
+
+        <div class="joia-card">
+            <img src="img/furo3.png" loading="eager" decoding="async">
+            <h3>Labret Titânio</h3>
+            <span>R$ 89,90</span>
+            <button onclick="comprar('Labret Titânio')">Comprar no WhatsApp</button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/furo2.png" loading="eager" decoding="async">
+            <h3>Argola Aço Cirúrgico</h3>
+            <span>R$ 69,90</span>
+            <button onclick="comprar('Argola Aço Cirúrgico')">Comprar no WhatsApp</button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/furo4.png" loading="eager" decoding="async">
+            <h3>Microbell Dourado</h3>
+            <span>R$ 99,90</span>
+            <button onclick="comprar('Microbell Dourado')">Comprar no WhatsApp</button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/furo5.png" loading="eager" decoding="async">
+            <h3>Nariz Cravejado</h3>
+            <span>R$ 59,90</span>
+            <button onclick="comprar('Nariz Cravejado')">Comprar no WhatsApp</button>
+        </div>
+    </div>
+    <!-- BOTÃO VER LOJA COMPLETA -->
+        <div class="ver-loja-container">
+    <a href="loja.html" class="btn-ver-loja">
+        Ver loja completa
+    </a>
+    </div>
+</section>
+
+<!-- FORMULÁRIO -->
+<section id="orçamento">
+    <h2>Agendar meu atendimento exclusivo</h2>
+
+    <form class="formulario" onsubmit="enviarWhats(event)">
+        <input type="text" id="nome" placeholder="Seu nome" required>
+
+        <select id="tipo">
+            <option value="">O que você deseja?</option>
+            <option value="Perfuração">Perfuração</option>
+            <option value="Compra de Joia">Compra de Joia</option>
+        </select>
+
+        <input type="text" id="furacao" placeholder="Qual perfuração ou joia?">
+        <textarea id="mensagem" placeholder="Mensagem adicional"></textarea>
+
+       <button type="submit" class="btn-whatsapp">
+        <span class="icon"><img width="20" height="20" src="https://img.icons8.com/ios/50/FFFFFF/whatsapp--v1.png" alt="whatsapp--v1"/></span>
+        Enviar pelo WhatsApp
+</button>
+
+    </form>
+</section>
+
+<footer class="footer-simples">
+    <div class="footer-linha">
+        <span class="footer-esquerda">
+            © 2026 - Deia Piercer | Furo humanizado
+        </span>
+
+        <span class="footer-direita">
+          © 2026 Junek Systems • Criação de Sites Profissionais
+        </span>
+    </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+

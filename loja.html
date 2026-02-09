@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Loja</title>
+    <link rel="stylesheet" href="css/base.css">
+    <link rel="stylesheet" href="css/desktop.css">
+    <link rel="stylesheet" href="css/mobile.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<a href="index.html" class="btn-voltar" title="Voltar para o início">
+    <i class="fa-solid fa-arrow-left"></i>
+</a>
+<body>
+
+<section class="loja">
+
+    <h2>Joias disponíveis</h2>
+    <p class="loja-descricao">
+        Joias esterilizadas, seguras e selecionadas para cada perfuração
+    </p>
+
+    <!-- GRID DE PRODUTOS -->
+    <div class="joias-grid">
+
+        <div class="joia-card">
+            <img src="img/furo1.png" alt="Argola Nariz">
+            <h3>Argola Nariz</h3>
+            <span>R$ 60,00</span>
+            <button onclick="addCarrinho('Argola Nariz', 60)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/helix.jpg" alt="Piercing Hélix">
+            <h3>Piercing Hélix</h3>
+            <span>R$ 80,00</span>
+            <button onclick="addCarrinho('Piercing Hélix', 80)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/helix.jpg" alt="Piercing Hélix">
+            <h3>Piercing Hélix</h3>
+            <span>R$ 80,00</span>
+            <button onclick="addCarrinho('Piercing Hélix', 80)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/helix.jpg" alt="Piercing Hélix">
+            <h3>Piercing Hélix</h3>
+            <span>R$ 80,00</span>
+            <button onclick="addCarrinho('Piercing Hélix', 80)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/helix.jpg" alt="Piercing Hélix">
+            <h3>Piercing Hélix</h3>
+            <span>R$ 80,00</span>
+            <button onclick="addCarrinho('Piercing Hélix', 80)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/helix.jpg" alt="Piercing Hélix">
+            <h3>Piercing Hélix</h3>
+            <span>R$ 80,00</span>
+            <button onclick="addCarrinho('Piercing Hélix', 80)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/helix.jpg" alt="Piercing Hélix">
+            <h3>Piercing Hélix</h3>
+            <span>R$ 80,00</span>
+            <button onclick="addCarrinho('Piercing Hélix', 80)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/helix.jpg" alt="Piercing Hélix">
+            <h3>Piercing Hélix</h3>
+            <span>R$ 80,00</span>
+            <button onclick="addCarrinho('Piercing Hélix', 80)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/helix.jpg" alt="Piercing Hélix">
+            <h3>Piercing Hélix</h3>
+            <span>R$ 80,00</span>
+            <button onclick="addCarrinho('Piercing Hélix', 80)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/helix.jpg" alt="Piercing Hélix">
+            <h3>Piercing Hélix</h3>
+            <span>R$ 80,00</span>
+            <button onclick="addCarrinho('Piercing Hélix', 80)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/helix.jpg" alt="Piercing Hélix">
+            <h3>Piercing Hélix</h3>
+            <span>R$ 80,00</span>
+            <button onclick="addCarrinho('Piercing Hélix', 80)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+        <div class="joia-card">
+            <img src="img/helix.jpg" alt="Piercing Hélix">
+            <h3>Piercing Hélix</h3>
+            <span>R$ 80,00</span>
+            <button onclick="addCarrinho('Piercing Hélix', 80)">
+                Adicionar à cestinha
+            </button>
+        </div>
+
+    </div>
+
+    <!-- CARRINHO -->
+    <div class="carrinho">
+
+        <h3>Sua cestinha</h3>
+
+        <div id="lista-carrinho"></div>
+
+        <div class="carrinho-total">
+            Total: R$ <span id="total">0.00</span>
+        </div>
+
+        <button class="btn-whatsapp" onclick="finalizarWhats()">
+            Finalizar no WhatsApp
+        </button>
+
+    </div>
+
+</section>
+
+<!-- JS DA LOJA -->
+<script src="loja.js"></script>
+</body>
+</html>
